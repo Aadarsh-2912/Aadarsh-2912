@@ -24,11 +24,11 @@ I'm a full stack developer who likes the whole path from idea to production: cle
 
 |  |  |
 | :-- | :-- |
-| 🚀 **Now** | Founding Full Stack Engineer at **Aeza**, working in a team of four on an AI-powered social commerce platform for fashion |
-| 📍 **Based in** | West Bengal, India |
-| 🎓 **Studying** | B.Tech, University of Engineering & Management, Jaipur |
-| 🌱 **Exploring** | AI features, search and recommendations, cloud infrastructure |
-| 💬 **Ask me about** | React, Node.js, building APIs, shipping web products |
+| **Now** | Founding Full Stack Engineer at **Aeza**, working in a team of four on an AI-powered social commerce platform for fashion |
+| **Based in** | West Bengal, India |
+| **Studying** | B.Tech, University of Engineering & Management, Jaipur |
+| **Exploring** | AI features, search and recommendations, cloud infrastructure |
+| **Ask me about** | React, Node.js, building APIs, shipping web products |
 
 <br/>
 
@@ -48,7 +48,7 @@ I'm a full stack developer who likes the whole path from idea to production: cle
 
 <br/>
 
-## 📫 Let's connect
+## Let's connect
 
 I'm always up for a conversation about web products, AI features or good engineering.
 
