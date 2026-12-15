@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0b0b1a,50:3b2f8f,100:19a98c&text=Aadarsh%20Anand&fontColor=ffffff&fontSize=62&fontAlignY=50&animation=fadeIn" alt="Aadarsh Anand" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0b0b1a,50:3b2f8f,100:19a98c&text=Aadarsh%20Anand&fontColor=ffffff&fontSize=62&fontAlignY=38&animation=fadeIn" alt="Aadarsh Anand" width="100%" />
 
-<h3>Founding Full Stack Engineer @ <a href="https://aeza.in"><img src="aeza-logo.png" height="26" align="center" alt="Aeza" /></a></h3>
+<h3>Founding Full Stack Engineer @ <a href="https://aeza.in">Aeza <img src="aeza-logo.png" width="28" height="28" align="absmiddle" alt="Aeza logo" /></a></h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=8B7BFF&center=true&vCenter=true&width=620&height=36&lines=I+build+fast+web+apps.;I+design+scalable+APIs.;I+work+on+AI-powered+products.;I+ship+things+that+work." alt="Typing animation" />
 
